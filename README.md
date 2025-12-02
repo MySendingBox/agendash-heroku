@@ -3,7 +3,7 @@
 </p>
 <p align="center">
 
-  **Set up a Agendash instance on Heroku with ease**
+  **Set up a Agendash instance on Heroku and Clever Cloud with ease**
 
 </p>
 
@@ -12,6 +12,11 @@
 [Agendash](https://github.com/agenda/agendash) is the optional UI for [Agenda](https://github.com/agenda/agenda) which is a light-weight job scheduling library for Node.js
 
 </p>
+
+To run on local env  
+Fill en .env file with settings from .env.dist model  
+npm i  
+npm start  
 
 <p align="center">
 
